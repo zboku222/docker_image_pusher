@@ -1,1 +1,1 @@
-sunxiao0721/beecount-cloud:latest
+actualbudget/actual-server:26.10.0
