@@ -1,1 +1,2 @@
-sunxiao0721/beecount-cloud:latest
+ghcr.io/immich-app/immich-server:v4.0.0
+ghcr.io/immich-app/immich-machine-learning:v4.0.0
